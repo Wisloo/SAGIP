@@ -1,14 +1,3 @@
-ChingiChungus|lol123|user
-LaLapayag|babilover69420|admin
 user|user123|user
 admin|admin123|admin
-Shandy123|ilovechinitas|user
-ChingusBingladen|user123|user
-Ligmasigma|sundang123|user
-MyrrhMaganda|teddy123|user
-MyrrhJingus|teddy505|user
-Agnesdelosreyes|louislapayag|user
-Aldenrichards|user123|user
-JinkyPaquiao|Jinkymanny123|user
-LouisAntonio|user123|user
-Louis Antonio|user123|user
+
